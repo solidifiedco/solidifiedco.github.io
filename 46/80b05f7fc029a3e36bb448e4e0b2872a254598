@@ -1,0 +1,14 @@
+privacy.html
+  h_2d0a122ef2e536 239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4680b05f7fc029a3e36bb448e4e0b2872a254598",
+  "prompts": {},
+  "humans": {
+    "h_2d0a122ef2e536": {
+      "author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
