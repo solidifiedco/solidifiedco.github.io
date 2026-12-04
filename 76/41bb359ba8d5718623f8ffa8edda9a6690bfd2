@@ -1,0 +1,23 @@
+images/sky.svg
+  s_c8becabeacd991::t_de3f6384895075 1-24
+images/xumo.svg
+  s_c8becabeacd991::t_bdc8b710295fb2 1-31
+index.html
+  s_c8becabeacd991::t_76cdd12a38a981 581-594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7641bb359ba8d5718623f8ffa8edda9a6690bfd2",
+  "prompts": {},
+  "sessions": {
+    "s_c8becabeacd991": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "054fdb60-386f-4cbc-b779-fddc000df10c",
+        "model": "default"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
